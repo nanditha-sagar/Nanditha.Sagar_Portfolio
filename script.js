@@ -208,7 +208,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 5. TYPING EFFECT (Reuse existing)
   const typingElement = document.querySelector(".typing");
-  const texts = ["AI Explorer", "Web Developer", "Cinephile", "Stock Trader"];
+  const texts = ["AI & ML Developer", "Backend Engineer", "API Architect", "Quant & Tech Investigator"];
   let tIndex = 0, cIndex = 0, isDel = false;
 
   function typeEffect() {
