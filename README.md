@@ -63,6 +63,5 @@ Then visit `http://localhost:8000`.
 ## Contact
 
 - **Email:** a.n.nanditha.sagar@gmail.com
-- **Phone:** +91-9491476105
 - **GitHub:** [github.com/nanditha-sagar](https://github.com/nanditha-sagar)
 - **LinkedIn:** [linkedin.com/in/a-n-nanditha-562695259](https://www.linkedin.com/in/a-n-nanditha-562695259/)
